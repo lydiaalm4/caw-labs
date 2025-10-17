@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Palestine Information Card</title>
+
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #007b5f;
+      color: white;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .navbar h2 {
+      margin: 0;
+      font-size: 1.5em;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: white;
+      font-weight: 500;
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffe0e0;
+    }
+
+    .card {
+      max-width: 700px;
+      background-color: #fff;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #007b5f;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      color: #444;
+      border-bottom: 2px solid #007b5f;
+      padding-bottom: 6px;
+      margin-top: 30px;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 500px;
+      margin: 15px auto;
+      border-radius: 10px;
+      border: 2px solid #ddd;
+    }
+
+    ul {
+      background-color: #f0f8f4;
+      border-radius: 10px;
+      padding: 15px 25px;
+      list-style-type: square;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    p {
+      line-height: 1.6;
+      text-align: justify;
+      margin: 15px 0;
+    }
+
+    strong {
+      color: #007b5f;
+    }
+
+    em {
+      color: #a24d00;
+    }
+
+    b {
+      color: #d32f2f;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: #777;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+
+<body id="Top">
+  <nav class="navbar">
+    <h2>🇵🇸 Palnewstine</h2>
+    <div class="nav-links">
+      <a href="#map">Map</a>
+      <a href="#flag">Flag</a>
+      <a href="#history">History</a>
+      <a href="Lab1_exo2.html">Main News</a>
+    </div>
+  </nav>
+
+  <div class="card">
+    <h1>State of Palestine</h1>
+
+    <h2 id="map">Map</h2>
+    <img src="mappalestine.jpg" alt="Map of Palestine" />
+
+    <h2 id="flag">Flag</h2>
+    <img src="Flag_of_Palestine.svg.png" alt="Flag of Palestine" />
+
+    <h2>Key Information</h2>
+    <ul>
+      <li>Capital: Al-Quds</li>
+      <li>Area: 27,027 km²</li>
+      <li>Official Language: Arabic</li>
+      <li>Religion: Islam (predominant) &amp; Christianity</li>
+      <li>Main Cities: Al-Quds, Gaza, Ramallah, Nablus</li>
+    </ul>
+
+    <h2 id="history">Brief History</h2>
+
+    <p>
+      Palestine has a <strong>long and rich history</strong>, home to ancient
+      civilizations and sacred sites.
+    </p>
+
+    <p>
+      In the 20th century, major conflicts and territorial changes shaped its
+      <em>modern identity</em>.
+    </p>
+
+    <p>
+      Today, Palestinians continue their <b>struggle for peace</b> and national
+      recognition.
+    </p>
+
+  </div>
+</body>
+</html>
